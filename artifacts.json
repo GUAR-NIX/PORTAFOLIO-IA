@@ -1,0 +1,41 @@
+{
+  "repository": "GUAR-NIX/PORTAFOLIO-IA",
+  "release": "artifacts-v1",
+  "files": [
+    {
+      "path": "clasificador-quejas-cfpb/data/embeddings_bge_m3.npz",
+      "size": 6625871,
+      "sha256": "ac997f4db5e46f682ab87f533b2cdac113ccb417b38ab30ca3aa8c768edc9a15"
+    },
+    {
+      "path": "clasificador-quejas-cfpb/models/clasificador_quejas.joblib",
+      "size": 8525200,
+      "sha256": "444c26e9f72d9a0aabaa930e8e44fd72114f7695426cfbc63b46d61395caf696"
+    },
+    {
+      "path": "rag-ley-laboral-ecuador/data/indice/emb_articulos.npy",
+      "size": 1284224,
+      "sha256": "e9fb3a71aee6c2f50370ea4d9d0f7c54d6c7a48d11e8981914a1ff97fa663b6c"
+    },
+    {
+      "path": "rag-ley-laboral-ecuador/data/indice/emb_consultas.npz",
+      "size": 484097,
+      "sha256": "62a9988292d1b13c1dc742e434e5b4a1e204ff11ba661432735c163aca159430"
+    },
+    {
+      "path": "resenas-sentimiento-aspectos/data/embeddings_etiquetadas.npz",
+      "size": 12093593,
+      "sha256": "c94a2992e5cff65da809eba573421adb2010c30421636db421adbd11a0f76d39"
+    },
+    {
+      "path": "resenas-sentimiento-aspectos/data/modelo_clasico.joblib",
+      "size": 8053850,
+      "sha256": "e6a0a78fe4033a9d045a5feb43536fc78a3ff34b342448e187f7c2ee00d1ef5e"
+    },
+    {
+      "path": "resenas-sentimiento-aspectos/data/modelo_embeddings.joblib",
+      "size": 79470,
+      "sha256": "510fe5a57ce04afc0de6331b1ff3fe7ecf690e416dc0bd062a53d7d677a44292"
+    }
+  ]
+}

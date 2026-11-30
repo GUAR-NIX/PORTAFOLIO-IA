@@ -151,7 +151,7 @@ flowchart LR
 | **Cita textual en la salida del LLM** | Permite auditar cada etiqueta y contar alucinaciones (3 % de citas no literales en inglés). La cita va **antes** del aspecto en el esquema: Ollama genera en ese orden y el modelo "lee" antes de decidir. |
 | **Supervisión débil con estrellas** | 54 mil reseñas con estrellas entrenan el TF-IDF del clásico y 3 000 refuerzan la polaridad de los embeddings, sin etiquetar más. |
 | **Streaming con reservorio** | Se leen 13 GB y se guardan 7 MB; el archivo está ordenado por usuario, así que tomar las primeras reseñas sesgaría la muestra. Reanudable con `Range` (se cortó una vez a los 1,04 GB y siguió). |
-| **Todo grabado** | 440 respuestas del LLM y 6 364 embeddings versionados: las pruebas, la evaluación y la app corren sin Ollama. |
+| **Todo grabado** | 440 respuestas del LLM versionadas y 6 364 embeddings en el Release `artifacts-v1`: las pruebas, la evaluación y la app corren sin Ollama. |
 | **Sin texto crudo en el repo** | Amazon Reviews 2023 es de uso en investigación: se versionan ids, huellas SHA-1 y etiquetas, y `python -m resenas.muestra` reconstruye el texto desde la descarga comprobando cada huella. |
 | **Regresión con todas las quejas a la vez** | Una reseña con queja de calidad suele tener otras; el coeficiente aísla cada una. Errores robustos (HC1). |
 | **Tendencia intra-producto** | Se resta la tasa de cada producto antes de promediar por año: separa "los productos empeoraron" de "se vendían otros productos". |
