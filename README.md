@@ -23,7 +23,7 @@ when the baseline wins or ties.
 | **The clearest engineering example** | [Open-data agent](agente-datos-abiertos/README.md): what the LLM decides and what the code does, measured separately |
 | **An honest negative result** | [Complaint routing](clasificador-quejas-cfpb/README.md): the LLM does not beat a linear model |
 | **How it is checked** | [CI workflow](.github/workflows/ci.yml): Ruff, Markdown links and the tests of the six projects, with the LLM replaced by test doubles |
-| **Design and decisions** | The full README of each project (Spanish) has the architecture, limits and reproduction commands |
+| **Design and decisions** | The README of each project has the architecture, decisions, limits and reproduction commands, in English and Spanish |
 
 ## How results were measured
 
@@ -44,8 +44,9 @@ cd <project>
 
 Trained models and processed tables are not stored in Git: they are assets of the [`artifacts-v1` release](https://github.com/GUAR-NIX/PORTAFOLIO-IA/releases/tag/artifacts-v1), listed with their size and SHA-256 in [`artifacts.json`](artifacts.json).
 
-Each project has its own README, tests and `docs/GUIA_PASO_A_PASO.md` (Spanish). Raw data are not versioned: a script gets them from
-the official source. The English page of each project is a summary; the full documentation is in Spanish.
+Each project has its own README (full version in English, `README.md`, and in Spanish, `README.es.md`), tests and a
+step-by-step guide in `docs/GUIA_PASO_A_PASO.md` (Spanish). Raw data are not stored in Git: a script downloads them from the
+official source.
 See [CONTRIBUTING.md](CONTRIBUTING.md) to run the checks.
 
 ## Author

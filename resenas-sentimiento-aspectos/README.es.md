@@ -1,4 +1,4 @@
-🇪🇸 **Español** · 🇺🇸 [English (summary)](README.md)
+🇪🇸 **Español** · 🇺🇸 [English](README.md)
 
 # 🔎 Sentimiento por aspecto en reseñas de Amazon: reglas vs embeddings vs LLM local
 
@@ -163,6 +163,7 @@ guía de anotación: **[docs/GUIA_ANOTACION.md](docs/GUIA_ANOTACION.md)**
 
 ```bash
 pip install -r requirements.txt && pip install -e .
+python ../scripts/artifacts.py fetch --project resenas-sentimiento-aspectos   # modelos y embeddings desde el Release
 pytest                                           # 42 pruebas + 4 que se activan con la descarga; sin Ollama ni red
 python descargar_datos.py                        # 13 GB en streaming → 7 MB (~10 min, reanudable)
 python -m resenas.muestra                        # reconstruye el texto de las 700 reseñas etiquetadas (verifica huellas)
@@ -197,8 +198,8 @@ muestra el texto de las reseñas del test (solo sus citas etiquetadas y las pred
 │   └── graficos.py
 ├── app/streamlit_app.py
 ├── data/etiquetas/           etiquetas: dev 300 · test 320 · 2.ª pasada 160 · español 80 (.txt y .jsonl) + indice_muestra.jsonl
-├── data/grabacion_llm.jsonl  440 respuestas del LLM · data/embeddings_etiquetadas.npz (6 364 vectores)
-├── data/modelo_*.joblib      modelos entrenados (clásico 8 MB, embeddings 80 KB)
+├── data/grabacion_llm.jsonl  440 respuestas del LLM · data/embeddings_etiquetadas.npz (6 364 vectores, desde el Release)
+├── data/modelo_*.joblib      modelos entrenados (clásico 8 MB, embeddings 80 KB, desde el Release)
 ├── notebooks/                01 exploración · 02 evaluación · 03 hallazgos (ejecutados)
 ├── reports/                  evaluacion.json, predicciones, hallazgos/*.csv, figuras, capturas
 ├── tests/                    46 pruebas (LLM simulado o grabado); datos/ = 8 reseñas de prueba (ver LEEME.md)

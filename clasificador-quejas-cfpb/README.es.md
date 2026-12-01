@@ -1,4 +1,4 @@
-🇪🇸 **Español** · 🇺🇸 [English (summary)](README.md)
+🇪🇸 **Español** · 🇺🇸 [English](README.md)
 
 # 📨 Enrutamiento de quejas financieras: TF-IDF vs. embeddings vs. LLM, cascada y urgencia
 
@@ -343,7 +343,7 @@ powershell -ExecutionPolicy Bypass -File .\evaluar_en_mi_pc.ps1   # reproduce to
 
 Guía detallada: **[docs/GUIA_PASO_A_PASO.md](docs/GUIA_PASO_A_PASO.md)** · Ficha: **[MODEL_CARD.md](MODEL_CARD.md)**
 
-Las corridas lentas (embeddings y LLM) son **reanudables** y quedan grabadas en `data/`: la evaluación, `pytest`, la
+Las corridas lentas (embeddings y LLM) son **reanudables** y quedan grabadas (respuestas del LLM en `data/`; embeddings y modelo en el Release `artifacts-v1`): la evaluación, `pytest`, la
 API y la app corren sin Ollama. El README, la ficha y la guía se generan con `python -m quejas.informe` y una prueba
 verifica que sus cifras coincidan con `reports/resultados.json`.
 

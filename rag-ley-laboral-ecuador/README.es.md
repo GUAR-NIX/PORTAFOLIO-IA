@@ -1,4 +1,4 @@
-🇪🇸 **Español** · 🇺🇸 [English (summary)](README.md)
+🇪🇸 **Español** · 🇺🇸 [English](README.md)
 
 # ⚖️ Asistente RAG de la ley laboral del Ecuador (búsqueda híbrida + re-ranking + rechazo)
 
@@ -178,6 +178,7 @@ py -m venv .venv
 .\.venv\Scripts\python.exe -m pip install torch --index-url https://download.pytorch.org/whl/cpu
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m pip install -e .
+.\.venv\Scripts\python.exe ..\scripts\artifacts.py fetch --project rag-ley-laboral-ecuador   # embeddings grabados
 .\.venv\Scripts\python.exe -m pytest -q                                   # 30 pruebas
 $env:RAG_PROVEEDOR = "grabado"; .\.venv\Scripts\streamlit run app/streamlit_app.py
 ```
@@ -198,7 +199,7 @@ rag-ley-laboral-ecuador/
 │   ├── evaluar_generacion.py    cita exacta, rechazo, umbral, fidelidad
 │   └── graficos.py
 ├── data/articulos.jsonl         corpus troceado (versionado)
-├── data/indice/                 embeddings float16 + puntajes del re-ranker grabados
+├── data/indice/                 embeddings float16 (Release artifacts-v1) + puntajes del re-ranker grabados
 ├── data/grabacion_llm.jsonl     145 respuestas de qwen2.5:7b
 ├── data/evaluacion/preguntas.csv
 ├── api/main.py · app/streamlit_app.py

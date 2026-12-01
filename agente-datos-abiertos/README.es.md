@@ -1,4 +1,4 @@
-🇪🇸 **Español** · 🇺🇸 [English (summary)](README.md)
+🇪🇸 **Español** · 🇺🇸 [English](README.md)
 
 # 🌐 Agente de datos abiertos con herramientas: Banco Mundial + Open-Meteo
 

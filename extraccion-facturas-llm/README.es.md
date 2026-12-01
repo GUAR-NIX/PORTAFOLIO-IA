@@ -1,4 +1,4 @@
-🇪🇸 **Español** · 🇺🇸 [English (summary)](README.md)
+🇪🇸 **Español** · 🇺🇸 [English](README.md)
 
 # 🧾 Extracción de facturas PDF a JSON validado (LLM local + reglas del SRI)
 
